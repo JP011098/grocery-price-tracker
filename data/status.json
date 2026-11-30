@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-11-29T21:19:45.787238+00:00",
+  "last_run": "2026-11-30T03:19:15.088755+00:00",
   "total_attempted": 52,
   "total_succeeded": 8,
   "success_rate": 0.154,
@@ -38,28 +38,28 @@
       "store": "freshco",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/cilantro-coriander-1-bunch\" on this server. Reference #18.48b03b17.1795986479.16d79f81 https://errors.edgesuite.net/18.48b03b17.1795986479.16d79f81'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/cilantro-coriander-1-bunch\" on this server. Reference #18.ead11102.1796008047.beb871 https://errors.edgesuite.net/18.ead11102.1796008047.beb871'"
     },
     {
       "product": "Cilantro",
       "store": "superstore",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/cilantro/p/20091825001_EA?\" on this server. Reference #18.6b55c817.1795986489.1d045874 https://errors.edgesuite.net/18.6b55c817.1795986489.1d045874'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/cilantro/p/20091825001_EA?\" on this server. Reference #18.ea18d017.1796008058.64a2938a https://errors.edgesuite.net/18.ea18d017.1796008058.64a2938a'"
     },
     {
       "product": "Roma Tomatoes",
       "store": "freshco",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/roma-tomato-(plum-tomato)-2-count\" on this server. Reference #18.32213017.1795986512.2a4231df https://errors.edgesuite.net/18.32213017.1795986512.2a4231df'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/roma-tomato-(plum-tomato)-2-count\" on this server. Reference #18.ead11102.1796008080.c2982a https://errors.edgesuite.net/18.ead11102.1796008080.c2982a'"
     },
     {
       "product": "Roma Tomatoes",
       "store": "superstore",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/roma-tomatoes/p/20143381001_KG?\" on this server. Reference #18.6b55c817.1795986523.1d096df0 https://errors.edgesuite.net/18.6b55c817.1795986523.1d096df0'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/roma-tomatoes/p/20143381001_KG?\" on this server. Reference #18.ea18d017.1796008091.64a49b11 https://errors.edgesuite.net/18.ea18d017.1796008091.64a49b11'"
     },
     {
       "product": "Roma Tomatoes",
@@ -80,28 +80,28 @@
       "store": "superstore",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/white-onion/p/20003839001_KG?\" on this server. Reference #18.6b55c817.1795986567.1d102051 https://errors.edgesuite.net/18.6b55c817.1795986567.1d102051'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/white-onion/p/20003839001_KG?\" on this server. Reference #18.ea18d017.1796008135.64a73685 https://errors.edgesuite.net/18.ea18d017.1796008135.64a73685'"
     },
     {
       "product": "White Onion",
       "store": "freshco",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/white-onion-1-count\" on this server. Reference #18.5ab03b17.1795986590.e3753a36 https://errors.edgesuite.net/18.5ab03b17.1795986590.e3753a36'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/white-onion-1-count\" on this server. Reference #18.ead11102.1796008157.cb6fd9 https://errors.edgesuite.net/18.ead11102.1796008157.cb6fd9'"
     },
     {
       "product": "Sweet Onions, 3 lb Bag",
       "store": "superstore",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/sweet-onions-3-lb-bag/p/20155979_EA?\" on this server. Reference #18.6b55c817.1795986600.1d154e6f https://errors.edgesuite.net/18.6b55c817.1795986600.1d154e6f'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/sweet-onions-3-lb-bag/p/20155979_EA?\" on this server. Reference #18.ea18d017.1796008168.64a95ee7 https://errors.edgesuite.net/18.ea18d017.1796008168.64a95ee7'"
     },
     {
       "product": "Sweet Onions, 3 lb Bag",
       "store": "freshco",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/onions-sweet-1%252E36-kg\" on this server. Reference #18.48b03b17.1795986623.16ddf67d https://errors.edgesuite.net/18.48b03b17.1795986623.16ddf67d'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/onions-sweet-1%252E36-kg\" on this server. Reference #18.ecd11102.1796008191.1233e98a https://errors.edgesuite.net/18.ecd11102.1796008191.1233e98a'"
     },
     {
       "product": "Sweet Onions, 3 lb Bag",
@@ -115,14 +115,14 @@
       "store": "freshco",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/yellow-potatoes-local-(10-lb-bag)-4%252E54-kg\" on this server. Reference #18.48b03b17.1795986645.16deede4 https://errors.edgesuite.net/18.48b03b17.1795986645.16deede4'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/yellow-potatoes-local-(10-lb-bag)-4%252E54-kg\" on this server. Reference #18.ecd11102.1796008213.12367669 https://errors.edgesuite.net/18.ecd11102.1796008213.12367669'"
     },
     {
       "product": "Yellow Potatoes 10Lbs",
       "store": "superstore",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/yellow-potato-10-lb-bag/p/20601017001_EA?\" on this server. Reference #18.6b55c817.1795986655.1d1d715a https://errors.edgesuite.net/18.6b55c817.1795986655.1d1d715a'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/yellow-potato-10-lb-bag/p/20601017001_EA?\" on this server. Reference #18.ea18d017.1796008223.64ad027e https://errors.edgesuite.net/18.ea18d017.1796008223.64ad027e'"
     },
     {
       "product": "Yellow Potatoes 10Lbs",
@@ -143,7 +143,7 @@
       "store": "superstore",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/3-25-dahi-yogurt/p/21718724_EA?\" on this server. Reference #18.6b55c817.1795986701.1d242698 https://errors.edgesuite.net/18.6b55c817.1795986701.1d242698'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/3-25-dahi-yogurt/p/21718724_EA?\" on this server. Reference #18.ea18d017.1796008268.64afbecd https://errors.edgesuite.net/18.ea18d017.1796008268.64afbecd'"
     },
     {
       "product": "Avocados 5/6 Count",
@@ -164,21 +164,21 @@
       "store": "superstore",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/avocado-bag/p/21644936001_EA?\" on this server. Reference #18.6b55c817.1795986751.1d2b8ba2 https://errors.edgesuite.net/18.6b55c817.1795986751.1d2b8ba2'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/avocado-bag/p/21644936001_EA?\" on this server. Reference #18.ea18d017.1796008318.64b2f652 https://errors.edgesuite.net/18.ea18d017.1796008318.64b2f652'"
     },
     {
       "product": "Avocados 5/6 Count",
       "store": "freshco",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/hass-avocados-5-count-(ripe-in-3-5-days)\" on this server. Reference #18.ead11102.1795986774.f82fb08 https://errors.edgesuite.net/18.ead11102.1795986774.f82fb08'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/hass-avocados-5-count-(ripe-in-3-5-days)\" on this server. Reference #18.ecd11102.1796008341.12490983 https://errors.edgesuite.net/18.ecd11102.1796008341.12490983'"
     },
     {
       "product": "Shana Plain Paratha",
       "store": "superstore",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/plain-paratha/p/20990535001_EA?\" on this server. Reference #18.e818d017.1795986784.4c6ac9ac https://errors.edgesuite.net/18.e818d017.1795986784.4c6ac9ac'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/plain-paratha/p/20990535001_EA?\" on this server. Reference #18.ea18d017.1796008351.64b54979 https://errors.edgesuite.net/18.ea18d017.1796008351.64b54979'"
     },
     {
       "product": "Finish Quantum Ultimate+ Dishwasher Detergent, 96 Tablets",
@@ -206,63 +206,63 @@
       "store": "superstore",
       "brand": "Dairyland Creamery",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/creamery-butter-unsalted/p/21125358_EA?\" on this server. Reference #18.e818d017.1795986853.4c6ee4d4 https://errors.edgesuite.net/18.e818d017.1795986853.4c6ee4d4'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/creamery-butter-unsalted/p/21125358_EA?\" on this server. Reference #18.953d117.1796008421.9007e509 https://errors.edgesuite.net/18.953d117.1796008421.9007e509'"
     },
     {
       "product": "Unsalted Butter",
       "store": "superstore",
       "brand": "No Name",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/unsalted-butter/p/20316543002_EA?\" on this server. Reference #18.6b55c817.1795986875.1d3e45e8 https://errors.edgesuite.net/18.6b55c817.1795986875.1d3e45e8'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/unsalted-butter/p/20316543002_EA?\" on this server. Reference #18.953d117.1796008444.90097493 https://errors.edgesuite.net/18.953d117.1796008444.90097493'"
     },
     {
       "product": "Unsalted Butter",
       "store": "superstore",
       "brand": "PC",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/country-churned-unsalted-butter/p/20313456001_EA?\" on this server. Reference #18.e818d017.1795986898.4c718c07 https://errors.edgesuite.net/18.e818d017.1795986898.4c718c07'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/country-churned-unsalted-butter/p/20313456001_EA?\" on this server. Reference #18.ea18d017.1796008466.64bc6a1c https://errors.edgesuite.net/18.ea18d017.1796008466.64bc6a1c'"
     },
     {
       "product": "Unsalted Butter",
       "store": "superstore",
       "brand": "Lactantia Cultured",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/cultured-unsalted-butter/p/20056675_EA?\" on this server. Reference #18.e818d017.1795986920.4c72fae4 https://errors.edgesuite.net/18.e818d017.1795986920.4c72fae4'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/cultured-unsalted-butter/p/20056675_EA?\" on this server. Reference #18.ea18d017.1796008489.64bdca16 https://errors.edgesuite.net/18.ea18d017.1796008489.64bdca16'"
     },
     {
       "product": "Unsalted Butter",
       "store": "superstore",
       "brand": "Gay Lea",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/unsalted-butter/p/20559466_EA?\" on this server. Reference #18.6b55c817.1795986943.1d487440 https://errors.edgesuite.net/18.6b55c817.1795986943.1d487440'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/unsalted-butter/p/20559466_EA?\" on this server. Reference #18.ea18d017.1796008512.64bf3a36 https://errors.edgesuite.net/18.ea18d017.1796008512.64bf3a36'"
     },
     {
       "product": "Unsalted Butter",
       "store": "superstore",
       "brand": "Melt Organic",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/organic-buttery-sticks/p/20984009_EA?\" on this server. Reference #18.6b55c817.1795986966.1d4bbc1a https://errors.edgesuite.net/18.6b55c817.1795986966.1d4bbc1a'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/organic-buttery-sticks/p/20984009_EA?\" on this server. Reference #18.ea18d017.1796008534.64c0ac7a https://errors.edgesuite.net/18.ea18d017.1796008534.64c0ac7a'"
     },
     {
       "product": "Unsalted Butter",
       "store": "freshco",
       "brand": "Compliments",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/compliments-butter-stick-unsalted-454-g\" on this server. Reference #18.ead11102.1795986988.f95472d https://errors.edgesuite.net/18.ead11102.1795986988.f95472d'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/compliments-butter-stick-unsalted-454-g\" on this server. Reference #18.ead11102.1796008557.f92197 https://errors.edgesuite.net/18.ead11102.1796008557.f92197'"
     },
     {
       "product": "Salted Butter",
       "store": "freshco",
       "brand": "Compliments",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/compliments-butter-stick-salted-454-g\" on this server. Reference #18.ead11102.1795986999.f961d08 https://errors.edgesuite.net/18.ead11102.1795986999.f961d08'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/compliments-butter-stick-salted-454-g\" on this server. Reference #18.ead11102.1796008568.fa3ddd https://errors.edgesuite.net/18.ead11102.1796008568.fa3ddd'"
     },
     {
       "product": "Salted Butter",
       "store": "superstore",
       "brand": "No Name",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/salted-butter/p/20325029_EA?\" on this server. Reference #18.e818d017.1795987010.4c78815e https://errors.edgesuite.net/18.e818d017.1795987010.4c78815e'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/salted-butter/p/20325029_EA?\" on this server. Reference #18.ea18d017.1796008578.64c377e6 https://errors.edgesuite.net/18.ea18d017.1796008578.64c377e6'"
     },
     {
       "product": "Salted Butter",
@@ -283,14 +283,14 @@
       "store": "superstore",
       "brand": "Gay Lea",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/salted-butter/p/20559408_EA?\" on this server. Reference #18.6b55c817.1795987053.1d58668b https://errors.edgesuite.net/18.6b55c817.1795987053.1d58668b'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/salted-butter/p/20559408_EA?\" on this server. Reference #18.ea18d017.1796008622.64c6136c https://errors.edgesuite.net/18.ea18d017.1796008622.64c6136c'"
     },
     {
       "product": "Salted Butter",
       "store": "superstore",
       "brand": "Dairyland Creamery",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/creamery-butter-salted/p/21125357_EA?\" on this server. Reference #18.6b55c817.1795987076.1d5bdb48 https://errors.edgesuite.net/18.6b55c817.1795987076.1d5bdb48'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/creamery-butter-salted/p/21125357_EA?\" on this server. Reference #18.19192117.1796008644.429b475d https://errors.edgesuite.net/18.19192117.1796008644.429b475d'"
     },
     {
       "product": "Mint",
@@ -304,14 +304,14 @@
       "store": "superstore",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/mint-fresh/p/20139326001_EA?\" on this server. Reference #18.6b55c817.1795987109.1d60d321 https://errors.edgesuite.net/18.6b55c817.1795987109.1d60d321'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/mint-fresh/p/20139326001_EA?\" on this server. Reference #18.ea18d017.1796008678.64c995f0 https://errors.edgesuite.net/18.ea18d017.1796008678.64c995f0'"
     },
     {
       "product": "Mint",
       "store": "freshco",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/mint-1-bunch\" on this server. Reference #18.1bdbc017.1795987131.46aee9a8 https://errors.edgesuite.net/18.1bdbc017.1795987131.46aee9a8'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/mint-1-bunch\" on this server. Reference #18.ecd11102.1796008701.1270f431 https://errors.edgesuite.net/18.ecd11102.1796008701.1270f431'"
     },
     {
       "product": "Ginger",
@@ -325,14 +325,14 @@
       "store": "superstore",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/ginger/p/20179038001_KG?\" on this server. Reference #18.6b55c817.1795987152.1d679363 https://errors.edgesuite.net/18.6b55c817.1795987152.1d679363'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.realcanadiansuperstore.ca/en/ginger/p/20179038001_KG?\" on this server. Reference #18.ea18d017.1796008722.64cc65b0 https://errors.edgesuite.net/18.ea18d017.1796008722.64cc65b0'"
     },
     {
       "product": "Ginger",
       "store": "freshco",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/ginger-root\" on this server. Reference #18.14dbc017.1795987175.4c1f2dc3 https://errors.edgesuite.net/18.14dbc017.1795987175.4c1f2dc3'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/ginger-root\" on this server. Reference #18.ead11102.1796008744.10dff29 https://errors.edgesuite.net/18.ead11102.1796008744.10dff29'"
     }
   ],
   "duplicate_price_warnings": [],
