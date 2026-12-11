@@ -1,13 +1,13 @@
 {
-  "last_run": "2026-12-10T04:02:41.000081+00:00",
+  "last_run": "2026-12-11T06:31:05.413327+00:00",
   "total_attempted": 52,
-  "total_succeeded": 27,
-  "success_rate": 0.519,
+  "total_succeeded": 28,
+  "success_rate": 0.538,
   "by_store": {
     "walmart": {
       "attempted": 13,
-      "succeeded": 0,
-      "success_rate": 0.0
+      "succeeded": 1,
+      "success_rate": 0.077
     },
     "freshco": {
       "attempted": 10,
@@ -38,14 +38,14 @@
       "store": "freshco",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/cilantro-coriander-1-bunch\" on this server. Reference #18.1513d517.1796874883.24c37e99 https://errors.edgesuite.net/18.1513d517.1796874883.24c37e99'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/cilantro-coriander-1-bunch\" on this server. Reference #18.4a951eb8.1796970179.15866c4d https://errors.edgesuite.net/18.4a951eb8.1796970179.15866c4d'"
     },
     {
       "product": "Roma Tomatoes",
       "store": "freshco",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/roma-tomato-(plum-tomato)-2-count\" on this server. Reference #18.b3c83017.1796874902.357cc7fe https://errors.edgesuite.net/18.b3c83017.1796874902.357cc7fe'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/roma-tomato-(plum-tomato)-2-count\" on this server. Reference #18.4a951eb8.1796970199.1587222f https://errors.edgesuite.net/18.4a951eb8.1796970199.1587222f'"
     },
     {
       "product": "Roma Tomatoes",
@@ -66,14 +66,14 @@
       "store": "freshco",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/white-onion-1-count\" on this server. Reference #18.1513d517.1796874951.24c9532f https://errors.edgesuite.net/18.1513d517.1796874951.24c9532f'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/white-onion-1-count\" on this server. Reference #18.54951eb8.1796970250.6d359a6e https://errors.edgesuite.net/18.54951eb8.1796970250.6d359a6e'"
     },
     {
       "product": "Sweet Onions, 3 lb Bag",
       "store": "freshco",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/onions-sweet-1%252E36-kg\" on this server. Reference #18.1513d517.1796874972.24cb50c5 https://errors.edgesuite.net/18.1513d517.1796874972.24cb50c5'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/onions-sweet-1%252E36-kg\" on this server. Reference #18.4a951eb8.1796970270.1589f1fc https://errors.edgesuite.net/18.4a951eb8.1796970270.1589f1fc'"
     },
     {
       "product": "Sweet Onions, 3 lb Bag",
@@ -87,7 +87,7 @@
       "store": "freshco",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/yellow-potatoes-local-(10-lb-bag)-4%252E54-kg\" on this server. Reference #18.b3c83017.1796874992.35853c43 https://errors.edgesuite.net/18.b3c83017.1796874992.35853c43'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/yellow-potatoes-local-(10-lb-bag)-4%252E54-kg\" on this server. Reference #18.4a951eb8.1796970291.158ac01e https://errors.edgesuite.net/18.4a951eb8.1796970291.158ac01e'"
     },
     {
       "product": "Yellow Potatoes 10Lbs",
@@ -122,7 +122,7 @@
       "store": "freshco",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/hass-avocados-5-count-(ripe-in-3-5-days)\" on this server. Reference #18.1513d517.1796875081.24d4fa7b https://errors.edgesuite.net/18.1513d517.1796875081.24d4fa7b'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/hass-avocados-5-count-(ripe-in-3-5-days)\" on this server. Reference #18.4a951eb8.1796970377.158e3d62 https://errors.edgesuite.net/18.4a951eb8.1796970377.158e3d62'"
     },
     {
       "product": "Finish Quantum Ultimate+ Dishwasher Detergent, 96 Tablets",
@@ -150,21 +150,14 @@
       "store": "freshco",
       "brand": "Compliments",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/compliments-butter-stick-unsalted-454-g\" on this server. Reference #18.b09c617.1796875216.7e134c11 https://errors.edgesuite.net/18.b09c617.1796875216.7e134c11'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/compliments-butter-stick-unsalted-454-g\" on this server. Reference #18.54951eb8.1796970516.6d4092f2 https://errors.edgesuite.net/18.54951eb8.1796970516.6d4092f2'"
     },
     {
       "product": "Salted Butter",
       "store": "freshco",
       "brand": "Compliments",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/compliments-butter-stick-salted-454-g\" on this server. Reference #18.b09c617.1796875226.7e135c98 https://errors.edgesuite.net/18.b09c617.1796875226.7e135c98'"
-    },
-    {
-      "product": "Salted Butter",
-      "store": "walmart",
-      "brand": "Great Value",
-      "method": "blocked_by_bot_protection",
-      "detail": "title='Verify Your Identity' body='We like real shoppers, not robots! Please press and hold the button below to verify yourself so we can keep spam bots off of Walmart.ca.'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/compliments-butter-stick-salted-454-g\" on this server. Reference #18.54951eb8.1796970527.6d410a37 https://errors.edgesuite.net/18.54951eb8.1796970527.6d410a37'"
     },
     {
       "product": "Salted Butter",
@@ -185,7 +178,7 @@
       "store": "freshco",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/mint-1-bunch\" on this server. Reference #18.1309c617.1796875320.14446d6e https://errors.edgesuite.net/18.1309c617.1796875320.14446d6e'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/mint-1-bunch\" on this server. Reference #18.54951eb8.1796970624.6d44f452 https://errors.edgesuite.net/18.54951eb8.1796970624.6d44f452'"
     },
     {
       "product": "Ginger",
@@ -199,7 +192,7 @@
       "store": "freshco",
       "brand": "",
       "method": "rendered_no_price_found",
-      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/ginger-root\" on this server. Reference #18.b3c83017.1796875350.35a622fc https://errors.edgesuite.net/18.b3c83017.1796875350.35a622fc'"
+      "detail": "title='Access Denied' body='Access Denied You don\\'t have permission to access \"http://www.freshco.com/products/ginger-root\" on this server. Reference #18.54951eb8.1796970655.6d461cbd https://errors.edgesuite.net/18.54951eb8.1796970655.6d461cbd'"
     }
   ],
   "duplicate_price_warnings": [

@@ -31,9 +31,9 @@
         "store": "superstore",
         "brand": "",
         "url": "https://www.realcanadiansuperstore.ca/en/cilantro/p/20091825001_EA?source=nspt&search-bar=Cilantro&storeId=1542",
-        "price": 1.5,
+        "price": 1.25,
         "currency": "CAD",
-        "last_updated": "2026-12-10T03:55:00.214693+00:00",
+        "last_updated": "2026-12-11T06:23:16.640548+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -42,13 +42,13 @@
     "cheapest": {
       "store": "superstore",
       "brand": "",
-      "price": 1.5,
+      "price": 1.25,
       "currency": "CAD",
       "url": "https://www.realcanadiansuperstore.ca/en/cilantro/p/20091825001_EA?source=nspt&search-bar=Cilantro&storeId=1542",
       "stale": false,
       "manual": false,
       "manual_source": "",
-      "last_updated": "2026-12-10T03:55:00.214693+00:00"
+      "last_updated": "2026-12-11T06:23:16.640548+00:00"
     },
     "trend": null
   },
@@ -76,7 +76,7 @@
         "url": "https://www.realcanadiansuperstore.ca/en/roma-tomatoes/p/20143381001_KG?source=nspt&search-bar=Roma+Tomatoes&storeId=1542",
         "price": 8.8,
         "currency": "CAD",
-        "last_updated": "2026-12-10T03:55:20.091842+00:00",
+        "last_updated": "2026-12-11T06:23:36.431362+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -101,7 +101,7 @@
       "stale": false,
       "manual": false,
       "manual_source": "",
-      "last_updated": "2026-12-10T03:55:20.091842+00:00"
+      "last_updated": "2026-12-11T06:23:36.431362+00:00"
     },
     "trend": null
   },
@@ -129,7 +129,7 @@
         "url": "https://www.realcanadiansuperstore.ca/en/white-onion/p/20003839001_KG?source=nspt&search-bar=White+Onion&storeId=1542",
         "price": 6.81,
         "currency": "CAD",
-        "last_updated": "2026-12-10T03:55:49.258596+00:00",
+        "last_updated": "2026-12-11T06:24:07.903892+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -154,7 +154,7 @@
       "stale": false,
       "manual": false,
       "manual_source": "",
-      "last_updated": "2026-12-10T03:55:49.258596+00:00"
+      "last_updated": "2026-12-11T06:24:07.903892+00:00"
     },
     "trend": null
   },
@@ -172,7 +172,7 @@
         "url": "https://www.realcanadiansuperstore.ca/en/sweet-onions-3-lb-bag/p/20155979_EA?source=nspt&search-bar=Sweet+Onion&storeId=1542",
         "price": 6.99,
         "currency": "CAD",
-        "last_updated": "2026-12-10T03:56:09.362963+00:00",
+        "last_updated": "2026-12-11T06:24:27.933575+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -207,7 +207,7 @@
       "stale": false,
       "manual": false,
       "manual_source": "",
-      "last_updated": "2026-12-10T03:56:09.362963+00:00"
+      "last_updated": "2026-12-11T06:24:27.933575+00:00"
     },
     "trend": null
   },
@@ -235,7 +235,7 @@
         "url": "https://www.realcanadiansuperstore.ca/en/yellow-potato-10-lb-bag/p/20601017001_EA?source=nspt&search-bar=Yellow+Potatoes&storeId=1542",
         "price": 7.0,
         "currency": "CAD",
-        "last_updated": "2026-12-10T03:56:49.954435+00:00",
+        "last_updated": "2026-12-11T06:25:08.660509+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -288,7 +288,7 @@
         "url": "https://www.realcanadiansuperstore.ca/en/3-25-dahi-yogurt/p/21718724_EA?source=nspt&search-bar=Suraj+Yogurt&storeId=1542",
         "price": 6.99,
         "currency": "CAD",
-        "last_updated": "2026-12-10T03:57:20.451772+00:00",
+        "last_updated": "2026-12-11T06:25:39.552273+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -303,7 +303,7 @@
       "stale": false,
       "manual": false,
       "manual_source": "",
-      "last_updated": "2026-12-10T03:57:20.451772+00:00"
+      "last_updated": "2026-12-11T06:25:39.552273+00:00"
     },
     "trend": "same"
   },
@@ -321,7 +321,7 @@
         "url": "https://www.costco.ca/p/-/bounty-plus-paper-towel-12-x-91-sheets/4000339232?langId=-24",
         "price": 39.99,
         "currency": "CAD",
-        "last_updated": "2026-12-10T03:57:22.888077+00:00",
+        "last_updated": "2026-12-11T06:25:42.158463+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -336,7 +336,7 @@
       "stale": false,
       "manual": false,
       "manual_source": "",
-      "last_updated": "2026-12-10T03:57:22.888077+00:00"
+      "last_updated": "2026-12-11T06:25:42.158463+00:00"
     },
     "trend": "same"
   },
@@ -354,7 +354,7 @@
         "url": "https://www.costco.ca/p/-/kirkland-signature-2-ply-bath-tissue-30-pack/4000111232?langId=-24",
         "price": 33.99,
         "currency": "CAD",
-        "last_updated": "2026-12-10T03:57:25.331125+00:00",
+        "last_updated": "2026-12-11T06:25:44.456893+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -369,7 +369,7 @@
       "stale": false,
       "manual": false,
       "manual_source": "",
-      "last_updated": "2026-12-10T03:57:25.331125+00:00"
+      "last_updated": "2026-12-11T06:25:44.456893+00:00"
     },
     "trend": "same"
   },
@@ -406,9 +406,9 @@
         "store": "superstore",
         "brand": "",
         "url": "https://www.realcanadiansuperstore.ca/en/avocado-bag/p/21644936001_EA?source=nspt&search-bar=Avacados&storeId=1542",
-        "price": 4.0,
+        "price": 5.0,
         "currency": "CAD",
-        "last_updated": "2026-12-10T03:57:58.972991+00:00",
+        "last_updated": "2026-12-11T06:26:14.978789+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -451,7 +451,7 @@
         "url": "https://www.realcanadiansuperstore.ca/en/plain-paratha/p/20990535001_EA?source=nspt&search-bar=Paratha&storeId=1542",
         "price": 2.49,
         "currency": "CAD",
-        "last_updated": "2026-12-10T03:58:18.865408+00:00",
+        "last_updated": "2026-12-11T06:26:35.033994+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -466,7 +466,7 @@
       "stale": false,
       "manual": false,
       "manual_source": "",
-      "last_updated": "2026-12-10T03:58:18.865408+00:00"
+      "last_updated": "2026-12-11T06:26:35.033994+00:00"
     },
     "trend": "same"
   },
@@ -495,7 +495,7 @@
         "url": "https://www.costco.ca/p/-/finish-quantum-ultimate-dishwasher-detergent-96-tablets/4000224829?langId=-24",
         "price": 28.99,
         "currency": "CAD",
-        "last_updated": "2026-12-10T03:58:31.455034+00:00",
+        "last_updated": "2026-12-11T06:26:48.730584+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -510,7 +510,7 @@
       "stale": false,
       "manual": false,
       "manual_source": "",
-      "last_updated": "2026-12-10T03:58:31.455034+00:00"
+      "last_updated": "2026-12-11T06:26:48.730584+00:00"
     },
     "trend": "same"
   },
@@ -528,7 +528,7 @@
         "url": "https://www.costco.ca/p/-/tide-ultra-concentrated-liquid-laundry-detergent-original-scent-146-loads/4000254430?langId=-24",
         "price": 34.99,
         "currency": "CAD",
-        "last_updated": "2026-12-10T03:58:33.859114+00:00",
+        "last_updated": "2026-12-11T06:26:50.975897+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -543,7 +543,7 @@
       "stale": false,
       "manual": false,
       "manual_source": "",
-      "last_updated": "2026-12-10T03:58:33.859114+00:00"
+      "last_updated": "2026-12-11T06:26:50.975897+00:00"
     },
     "trend": "same"
   },
@@ -561,7 +561,7 @@
         "url": "https://www.costco.ca/p/-/dove-daily-moisture-shampoo-118-l/4000344866?langId=-24",
         "price": 14.99,
         "currency": "CAD",
-        "last_updated": "2026-12-10T03:58:36.532328+00:00",
+        "last_updated": "2026-12-11T06:26:53.215400+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -576,7 +576,7 @@
       "stale": false,
       "manual": false,
       "manual_source": "",
-      "last_updated": "2026-12-10T03:58:36.532328+00:00"
+      "last_updated": "2026-12-11T06:26:53.215400+00:00"
     },
     "trend": "same"
   },
@@ -594,7 +594,7 @@
         "url": "https://www.costco.ca/p/-/dove-deep-moisture-body-wash-2-x-104-l/4000377963?langId=-24",
         "price": 14.97,
         "currency": "CAD",
-        "last_updated": "2026-12-10T03:58:38.925026+00:00",
+        "last_updated": "2026-12-11T06:26:55.448356+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -609,7 +609,7 @@
       "stale": false,
       "manual": false,
       "manual_source": "",
-      "last_updated": "2026-12-10T03:58:38.925026+00:00"
+      "last_updated": "2026-12-11T06:26:55.448356+00:00"
     },
     "trend": "same"
   },
@@ -627,7 +627,7 @@
         "url": "https://www.costco.ca/p/-/dove-daily-moisture-conditioner-118-l/4000344903?langId=-24",
         "price": 14.99,
         "currency": "CAD",
-        "last_updated": "2026-12-10T03:58:41.298882+00:00",
+        "last_updated": "2026-12-11T06:26:57.704113+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -642,7 +642,7 @@
       "stale": false,
       "manual": false,
       "manual_source": "",
-      "last_updated": "2026-12-10T03:58:41.298882+00:00"
+      "last_updated": "2026-12-11T06:26:57.704113+00:00"
     },
     "trend": "same"
   },
@@ -660,7 +660,7 @@
         "url": "https://www.costco.ca/p/-/colgate-active-prevention-plus-fresh-whitening-toothpaste-5-x-170-ml/4000287847?langId=-24",
         "price": 18.99,
         "currency": "CAD",
-        "last_updated": "2026-12-10T03:58:43.695517+00:00",
+        "last_updated": "2026-12-11T06:26:59.967645+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -675,7 +675,7 @@
       "stale": false,
       "manual": false,
       "manual_source": "",
-      "last_updated": "2026-12-10T03:58:43.695517+00:00"
+      "last_updated": "2026-12-11T06:26:59.967645+00:00"
     },
     "trend": "same"
   },
@@ -713,7 +713,7 @@
         "url": "https://www.realcanadiansuperstore.ca/en/creamery-butter-unsalted/p/21125358_EA?source=nspt&search-bar=Unsalted+Butter+Sticks&storeId=1542",
         "price": 7.0,
         "currency": "CAD",
-        "last_updated": "2026-12-10T03:59:27.753150+00:00",
+        "last_updated": "2026-12-11T06:27:45.727488+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -724,7 +724,7 @@
         "url": "https://www.realcanadiansuperstore.ca/en/unsalted-butter/p/20316543002_EA?source=nspt&search-bar=Unsalted+Butter+Sticks&storeId=1542",
         "price": 5.99,
         "currency": "CAD",
-        "last_updated": "2026-12-10T03:59:36.702972+00:00",
+        "last_updated": "2026-12-11T06:27:55.826383+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -735,7 +735,7 @@
         "url": "https://www.realcanadiansuperstore.ca/en/country-churned-unsalted-butter/p/20313456001_EA?source=nspt",
         "price": 7.99,
         "currency": "CAD",
-        "last_updated": "2026-12-10T03:59:45.598556+00:00",
+        "last_updated": "2026-12-11T06:28:05.562265+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -746,7 +746,7 @@
         "url": "https://www.realcanadiansuperstore.ca/en/cultured-unsalted-butter/p/20056675_EA?source=nspt",
         "price": 6.99,
         "currency": "CAD",
-        "last_updated": "2026-12-10T03:59:54.587297+00:00",
+        "last_updated": "2026-12-11T06:28:15.812766+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -757,7 +757,7 @@
         "url": "https://www.realcanadiansuperstore.ca/en/unsalted-butter/p/20559466_EA?source=nspt",
         "price": 8.49,
         "currency": "CAD",
-        "last_updated": "2026-12-10T04:00:04.623955+00:00",
+        "last_updated": "2026-12-11T06:28:24.807088+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -768,7 +768,7 @@
         "url": "https://www.realcanadiansuperstore.ca/en/organic-buttery-sticks/p/20984009_EA?source=nspt",
         "price": 7.29,
         "currency": "CAD",
-        "last_updated": "2026-12-10T04:00:13.580334+00:00",
+        "last_updated": "2026-12-11T06:28:33.956656+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -821,7 +821,7 @@
         "url": "https://www.realcanadiansuperstore.ca/en/salted-butter/p/20325029_EA?source=nspt&search-bar=salted+Butter+Sticks&storeId=1542",
         "price": 5.99,
         "currency": "CAD",
-        "last_updated": "2026-12-10T04:00:46.093328+00:00",
+        "last_updated": "2026-12-11T06:29:05.620253+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -830,11 +830,12 @@
         "store": "walmart",
         "brand": "Great Value",
         "url": "https://www.walmart.ca/en/ip/Great-Value-Salted-Butter/6000200237828?classType=REGULAR&athbdg=L1600&from=/search",
-        "price": 5.96,
+        "price": 4.97,
         "currency": "CAD",
-        "last_updated": "2026-09-30T18:25:31.381512+00:00",
-        "stale": true,
-        "last_attempt_method": "blocked_by_bot_protection"
+        "last_updated": "2026-12-11T06:29:17.215575+00:00",
+        "stale": false,
+        "manual": false,
+        "manual_source": ""
       },
       "walmart|Gay Lea|https://www.walmart.ca/en/ip/Gay-Lea-Salted-Butter/6000201029323?classType=REGULAR&athbdg=L1300&from=/search": {
         "store": "walmart",
@@ -852,7 +853,7 @@
         "url": "https://www.realcanadiansuperstore.ca/en/salted-butter/p/20559408_EA?source=nspt&search-bar=salted+Butter+Sticks&storeId=1542",
         "price": 8.49,
         "currency": "CAD",
-        "last_updated": "2026-12-10T04:01:15.360124+00:00",
+        "last_updated": "2026-12-11T06:29:37.475299+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -863,7 +864,7 @@
         "url": "https://www.realcanadiansuperstore.ca/en/creamery-butter-salted/p/21125357_EA?source=nspt&search-bar=salted+Butter+Sticks&storeId=1542",
         "price": 7.0,
         "currency": "CAD",
-        "last_updated": "2026-12-10T04:01:39.136225+00:00",
+        "last_updated": "2026-12-11T06:30:01.794418+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -871,14 +872,14 @@
     },
     "cheapest": {
       "store": "walmart",
-      "brand": "Gay Lea",
+      "brand": "Great Value",
       "price": 4.97,
       "currency": "CAD",
-      "url": "https://www.walmart.ca/en/ip/Gay-Lea-Salted-Butter/6000201029323?classType=REGULAR&athbdg=L1300&from=/search",
-      "stale": true,
+      "url": "https://www.walmart.ca/en/ip/Great-Value-Salted-Butter/6000200237828?classType=REGULAR&athbdg=L1600&from=/search",
+      "stale": false,
       "manual": false,
       "manual_source": "",
-      "last_updated": "2026-10-14T00:57:19.833346+00:00"
+      "last_updated": "2026-12-11T06:29:17.215575+00:00"
     },
     "trend": null
   },
@@ -906,7 +907,7 @@
         "url": "https://www.realcanadiansuperstore.ca/en/mint-fresh/p/20139326001_EA?source=nspt&search-bar=Mint&storeId=1542",
         "price": 1.99,
         "currency": "CAD",
-        "last_updated": "2026-12-10T04:01:58.378748+00:00",
+        "last_updated": "2026-12-11T06:30:21.469340+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -931,7 +932,7 @@
       "stale": false,
       "manual": false,
       "manual_source": "",
-      "last_updated": "2026-12-10T04:01:58.378748+00:00"
+      "last_updated": "2026-12-11T06:30:21.469340+00:00"
     },
     "trend": null
   },
@@ -959,7 +960,7 @@
         "url": "https://www.realcanadiansuperstore.ca/en/ginger/p/20179038001_KG?source=nspt&search-bar=Ginger&storeId=1542",
         "price": 5.51,
         "currency": "CAD",
-        "last_updated": "2026-12-10T04:02:28.222100+00:00",
+        "last_updated": "2026-12-11T06:30:52.623210+00:00",
         "stale": false,
         "manual": false,
         "manual_source": ""
@@ -984,7 +985,7 @@
       "stale": false,
       "manual": false,
       "manual_source": "",
-      "last_updated": "2026-12-10T04:02:28.222100+00:00"
+      "last_updated": "2026-12-11T06:30:52.623210+00:00"
     },
     "trend": null
   }
