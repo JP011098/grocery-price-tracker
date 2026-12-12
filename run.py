@@ -1,4 +1,4 @@
-"""
+
 Reads products.json (each product = one or more brand/store variants),
 scrapes every variant, and writes:
   - data/prices.json   current snapshot: every variant's price, plus the
